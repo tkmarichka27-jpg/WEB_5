@@ -1,0 +1,63 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+/* Стилі для повідомлень */
+.loading { 
+    color: #666; 
+    font-style: italic; 
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 20px;
+}
+.error { 
+    color: #dc3545; 
+    grid-column: 1 / -1; 
+    text-align: center;
+    padding: 20px;
+    font-weight: bold;
+}
+
+/* Стилі для кнопки */
+button {
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+button:hover { 
+    background: #0056b3; 
+}
+button:disabled { 
+    background: #ccc; 
+    cursor: not-allowed; 
+}
+
+/* Стилі для Галереї (CSS Grid) */
+#gallery-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 15px;
+}
+
+.dog-image {
+    width: 100%;
+    aspect-ratio: 1 / 1; 
+    object-fit: cover; 
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Адаптивність: на вузьких екранах 2 колонки */
+@media (max-width: 600px) {
+    #gallery-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
